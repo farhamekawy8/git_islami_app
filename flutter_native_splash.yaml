@@ -1,0 +1,66 @@
+# flutter_native_splash-development.yaml
+#flutter_native_splash:
+#  color: "#202020"
+#image: assets/images/splash_screen.png
+#color_dark: "#202020"
+# image_dark: assets/images/splash_screen.png
+# branding_dark: assets/images/branding_logo.png
+
+# android_12:
+# image: assets/images/splash_screen.png
+# icon_background_color: "#202020"
+# image_dark: assets/images/splash_screen.png
+# icon_background_color_dark: "#202020"
+# branding_dark: assets/images/branding_logo.png
+
+
+flutter_native_splash:
+
+  android: true
+  ios: true
+  web: true
+
+  color: "#202020"
+  color_dark: "#202020"
+  color_dark_android: "#202020"
+  color_dark_ios: "#202020"
+  color_dark_web: "#202020"
+
+  image: assets/images/splash_new_logo.png
+  image_dark: assets/images/splash_new_logo.png
+  image_dark_android: assets/images/splash_new_logo.png
+  image_dark_ios: assets/images/splash_new_logo.png
+  image_dark_web: assets/images/splash_new_logo.png
+
+
+  android_gravity: center
+
+  branding: assets/images/splash_branding.png
+  branding_dark: assets/images/splash_branding.png
+  branding_dark_android: assets/images/splash_branding.png
+  branding_dark_ios: assets/images/splash_branding.png
+  branding_dark_web: assets/images/splash_branding.png
+
+
+  branding_mode: bottom                # default bottom
+  branding_bottom_padding: 24          # default 0
+  branding_bottom_padding_android: 24  # default 0
+  branding_bottom_padding_ios: 24      # default 0
+
+
+  fullscreen: true
+
+
+
+  #========================================================================
+
+  android_12:
+
+    color: "#202020"
+    color_dark: "#202020"
+    image: assets/images/splash_new_logo.png
+    image_dark: assets/images/splash_new_logo.png
+    icon_background_color: "#202020"
+    icon_background_color_dark: "#202020"
+    branding: assets/images/splash_branding.png
+    branding_dark: assets/images/splash_branding.png
